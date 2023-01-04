@@ -9,7 +9,7 @@
     "server": "nodemon server.js",
     "react": "cd ./reactNative && npm run-script start",
     "app": "concurrently \"npm run server\" \"npm run react\"",
-    "start": "node server.js",
+    "start": "node init && node server.js",
     "heroku-postbuild": "cd view && npm install && npm run build"
   },
   "author": "Abdullah , Asma , Doha , Numan",
